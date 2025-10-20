@@ -1,5 +1,0 @@
-# Ignore configuration files containing secrets
-config.js
-
-# Ignore node modules, if you ever use npm
-/node_modules
